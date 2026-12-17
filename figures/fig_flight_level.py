@@ -1,8 +1,8 @@
-# Author: Tran Anh Dung (Trần Anh Dũng)
+# Author: Anh-Dũng Tran
 #   Institute of Mathematical and Computational Sciences (IMACS), Ho Chi Minh City University of Technology,
 #   and Industrial University of Ho Chi Minh City, Vietnam
 #   tadung.sdh231@hcmut.edu.vn, trananhdung@iuh.edu.vn
-# Copyright (c) 2026 Tran Anh Dung. Released under the MIT License (see LICENSE).
+# Copyright (c) 2026 Anh-Dũng Tran. Released under the MIT License (see LICENSE).
 """Figure for Section 3.1: buildings as vertical prisms, the flight level z0,
 and the orthogonal projection onto the map plane.  Synthetic, illustrative scene."""
 import itertools, numpy as np, matplotlib

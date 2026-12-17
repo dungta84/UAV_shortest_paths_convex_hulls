@@ -1,5 +1,5 @@
-# Author: Tran Anh Dung (Trần Anh Dũng), IMACS (HCMUT) and IUH, Vietnam; tadung.sdh231@hcmut.edu.vn, trananhdung@iuh.edu.vn
-# Copyright (c) 2026 Tran Anh Dung. Released under the MIT License (see LICENSE).
+# Author: Anh-Dũng Tran, IMACS (HCMUT) and IUH, Vietnam; tadung.sdh231@hcmut.edu.vn, trananhdung@iuh.edu.vn
+# Copyright (c) 2026 Anh-Dũng Tran. Released under the MIT License (see LICENSE).
 """Re-encode the title scene of Supplementary Video S1 in three variants and join it with scenes 01-10."""
 import os, subprocess, numpy as np, matplotlib
 matplotlib.use('Agg')
@@ -11,7 +11,7 @@ CG1 = 'Convex hulls and exact visibility-graph reduction'
 CG2 = 'for Euclidean shortest paths among polygonal obstacles,'
 CG3 = 'with an application to UAV flight in urban areas'
 SCENE = 'Example on a real urban scene: 51 building outlines, inflated by a safety radius r = 3 m'
-AUTH = 'Trần Anh Dũng'
+AUTH = 'Anh-Dũng Tran'
 AFF = 'IMACS, Ho Chi Minh City University of Technology (HCMUT), VNU-HCM; Industrial University of Ho Chi Minh City (IUH)'
 MAIL = 'tadung.sdh231@hcmut.edu.vn, trananhdung@iuh.edu.vn'
 

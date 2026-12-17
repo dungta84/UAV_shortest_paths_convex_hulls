@@ -1,8 +1,8 @@
-# Author: Tran Anh Dung (Trần Anh Dũng)
+# Author: Anh-Dũng Tran
 #   Institute of Mathematical and Computational Sciences (IMACS), Ho Chi Minh City University of Technology,
 #   and Industrial University of Ho Chi Minh City, Vietnam
 #   tadung.sdh231@hcmut.edu.vn, trananhdung@iuh.edu.vn
-# Copyright (c) 2026 Tran Anh Dung. Released under the MIT License (see LICENSE).
+# Copyright (c) 2026 Anh-Dũng Tran. Released under the MIT License (see LICENSE).
 """Full visibility graph, tangent graph and proposed graph on the same area (r = 3 m).
 Run from any folder; writes fig_graphs3.pdf/.png to the current folder."""
 import sys, pathlib, numpy as np, matplotlib

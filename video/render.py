@@ -1,8 +1,8 @@
-# Author: Tran Anh Dung (Trần Anh Dũng)
+# Author: Anh-Dũng Tran
 #   Institute of Mathematical and Computational Sciences (IMACS), Ho Chi Minh City University of Technology,
 #   and Industrial University of Ho Chi Minh City, Vietnam
 #   tadung.sdh231@hcmut.edu.vn, trananhdung@iuh.edu.vn
-# Copyright (c) 2026 Tran Anh Dung. Released under the MIT License (see LICENSE).
+# Copyright (c) 2026 Anh-Dũng Tran. Released under the MIT License (see LICENSE).
 """Supplementary video: shortest UAV path in an urban scene by the convex-hull reduction of the visibility graph.
 Usage: python3 render.py preview   (writes key frames)  |  python3 render.py video"""
 import sys, os, pickle, subprocess, heapq, numpy as np, shapely, matplotlib
@@ -133,7 +133,7 @@ def sc_title():
     fig=plt.figure(figsize=(W/100,Hh/100),dpi=100,facecolor=C['bg'])
     fig.text(0.5,0.64,'Shortest path planning for UAVs in urban environments',ha='center',fontsize=26,fontweight='bold',color=C['txt'])
     fig.text(0.5,0.555,'by reducing obstacles with convex hulls',ha='center',fontsize=24,color=C['txt'])
-    fig.text(0.5,0.47,'Trần Anh Dũng',ha='center',fontsize=17,color=C['txt'])
+    fig.text(0.5,0.47,'Anh-Dũng Tran',ha='center',fontsize=17,color=C['txt'])
     fig.text(0.5,0.38,'Example on a real urban scene: 51 building outlines, inflated by a safety radius r = 3 m',ha='center',fontsize=16,color='#5f6368')
     fig.text(0.5,0.32,'Supplementary video S1',ha='center',fontsize=14,color='#5f6368')
     img=grab(fig); plt.close(fig); return img

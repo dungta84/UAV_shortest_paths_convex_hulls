@@ -6,7 +6,7 @@ Code and data for the papers
 * **Shortest path planning for UAVs in urban environments by reducing obstacles with convex hulls**
   (Vietnamese title: *Lập đường bay ngắn nhất cho UAV trong môi trường đô thị thông qua rút gọn chướng ngại vật bằng bao lồi*).
 
-Author: Trần Anh Dũng (Tran Anh Dung), Institute of Mathematical and Computational Sciences (IMACS) and Faculty of Applied Science, Ho Chi Minh City University of Technology (HCMUT); Vietnam National University Ho Chi Minh City; Industrial University of Ho Chi Minh City (IUH).
+Author: Anh-Dũng Tran, Institute of Mathematical and Computational Sciences (IMACS) and Faculty of Applied Science, Ho Chi Minh City University of Technology (HCMUT); Vietnam National University Ho Chi Minh City; Industrial University of Ho Chi Minh City (IUH).
 E-mail: tadung.sdh231@hcmut.edu.vn, trananhdung@iuh.edu.vn
 
 A UAV that flies at a fixed altitude among buildings plans its route on the visibility graph of the enlarged building footprints. Replacing each footprint by its convex hull makes this graph smaller, but the hulls of neighbouring buildings overlap and can close an alley. The papers group the obstacles into clusters with pairwise disjoint hulls, split the gaps inside each cluster hull into pockets, and prove that every pocket whose gates lie on one hull edge can be filled without changing any shortest-path distance or visibility relation between points outside the filled pockets. Queries that start or end inside a filled pocket are answered with the vertices of that pocket.
