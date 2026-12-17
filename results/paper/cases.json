@@ -1,0 +1,278 @@
+[
+ {
+  "r_m": 2.0,
+  "seed": 1,
+  "n_obstacles": 32,
+  "n_vertices": 713,
+  "n_clusters": 25,
+  "max_cluster": 3,
+  "regions": {
+   "0": 2,
+   "1": 50,
+   "2": 5
+  },
+  "filled_area_m2": 14876.009049899745,
+  "through_area_m2": 9130.380875473382,
+  "t_reduce": 0.007331584999974439,
+  "full": {
+   "nodes": 700,
+   "edges": 5281,
+   "build_s": 1.179565258000025,
+   "query_s": 2.488765793000084,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 413,
+   "edges": 863,
+   "build_s": 0.06179286100007175,
+   "query_s": 1.265560927000024,
+   "same_feasibility": true,
+   "max_abs_diff_m": 3.7613132519709325e-05
+  },
+  "hull": {
+   "nodes": 308,
+   "edges": 601,
+   "build_s": 0.025744528000018363,
+   "query_s": 0.9333777969999346,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.5244286860015563e-05,
+   "aug_nodes": 105,
+   "aug_edges": 2461,
+   "aug_s": 0.9516767949999121
+  },
+  "special_queries": 59,
+  "infeasible": 0,
+  "median_L_m": 369.8822649721726
+ },
+ {
+  "r_m": 2.0,
+  "seed": 2,
+  "n_obstacles": 32,
+  "n_vertices": 713,
+  "n_clusters": 25,
+  "max_cluster": 3,
+  "regions": {
+   "0": 2,
+   "1": 50,
+   "2": 5
+  },
+  "filled_area_m2": 14876.009049899745,
+  "through_area_m2": 9130.380875473382,
+  "t_reduce": 0.007351810000045589,
+  "full": {
+   "nodes": 700,
+   "edges": 5281,
+   "build_s": 1.1354813240000112,
+   "query_s": 2.5961320349999824,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 413,
+   "edges": 863,
+   "build_s": 0.0619916140000214,
+   "query_s": 1.3460385170000109,
+   "same_feasibility": true,
+   "max_abs_diff_m": 4.196912016141141e-05
+  },
+  "hull": {
+   "nodes": 308,
+   "edges": 601,
+   "build_s": 0.02688027100009549,
+   "query_s": 0.9383230689999209,
+   "same_feasibility": true,
+   "max_abs_diff_m": 4.196912016141141e-05,
+   "aug_nodes": 105,
+   "aug_edges": 2461,
+   "aug_s": 0.8050968000000012
+  },
+  "special_queries": 64,
+  "infeasible": 0,
+  "median_L_m": 351.6584565790416
+ },
+ {
+  "r_m": 3.0,
+  "seed": 1,
+  "n_obstacles": 22,
+  "n_vertices": 662,
+  "n_clusters": 17,
+  "max_cluster": 3,
+  "regions": {
+   "0": 2,
+   "1": 47,
+   "2": 4
+  },
+  "filled_area_m2": 18325.84411895747,
+  "through_area_m2": 9572.242481621746,
+  "t_reduce": 0.006572196000092845,
+  "full": {
+   "nodes": 650,
+   "edges": 4347,
+   "build_s": 1.0948107429999254,
+   "query_s": 2.446591673000057,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 372,
+   "edges": 721,
+   "build_s": 0.06252054399999452,
+   "query_s": 1.1747723839999935,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.1088609855723917e-05
+  },
+  "hull": {
+   "nodes": 241,
+   "edges": 424,
+   "build_s": 0.01570712300008381,
+   "query_s": 0.7820261750000554,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.1088609855723917e-05,
+   "aug_nodes": 132,
+   "aug_edges": 2309,
+   "aug_s": 0.5984776579999789
+  },
+  "special_queries": 86,
+  "infeasible": 0,
+  "median_L_m": 371.7732032483856
+ },
+ {
+  "r_m": 3.0,
+  "seed": 2,
+  "n_obstacles": 22,
+  "n_vertices": 662,
+  "n_clusters": 17,
+  "max_cluster": 3,
+  "regions": {
+   "0": 2,
+   "1": 47,
+   "2": 4
+  },
+  "filled_area_m2": 18325.84411895747,
+  "through_area_m2": 9572.242481621746,
+  "t_reduce": 0.006352844000048208,
+  "full": {
+   "nodes": 650,
+   "edges": 4347,
+   "build_s": 1.1151503730000059,
+   "query_s": 2.2801627770001005,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 372,
+   "edges": 721,
+   "build_s": 0.054800926999973854,
+   "query_s": 1.1009050889999799,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.1088609855723917e-05
+  },
+  "hull": {
+   "nodes": 241,
+   "edges": 424,
+   "build_s": 0.015557865999994647,
+   "query_s": 0.6897431930000266,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.1088609855723917e-05,
+   "aug_nodes": 132,
+   "aug_edges": 2309,
+   "aug_s": 0.63873607000005
+  },
+  "special_queries": 90,
+  "infeasible": 0,
+  "median_L_m": 401.80780484280206
+ },
+ {
+  "r_m": 5.0,
+  "seed": 1,
+  "n_obstacles": 9,
+  "n_vertices": 555,
+  "n_clusters": 6,
+  "max_cluster": 3,
+  "regions": {
+   "0": 11,
+   "1": 25,
+   "2": 2
+  },
+  "filled_area_m2": 19079.27352973936,
+  "through_area_m2": 13396.489502116285,
+  "t_reduce": 0.0024113700000043536,
+  "full": {
+   "nodes": 471,
+   "edges": 2751,
+   "build_s": 0.4259686379999721,
+   "query_s": 1.2655394219999607,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 252,
+   "edges": 432,
+   "build_s": 0.021400880999976835,
+   "query_s": 0.4735637180000367,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.6737458370007516e-05
+  },
+  "hull": {
+   "nodes": 117,
+   "edges": 185,
+   "build_s": 0.0038142460000472056,
+   "query_s": 0.25486227999999755,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.6737458370007516e-05,
+   "aug_nodes": 135,
+   "aug_edges": 1428,
+   "aug_s": 0.14839959600010388
+  },
+  "special_queries": 91,
+  "infeasible": 14,
+  "median_L_m": 362.1349822963757
+ },
+ {
+  "r_m": 5.0,
+  "seed": 2,
+  "n_obstacles": 9,
+  "n_vertices": 555,
+  "n_clusters": 6,
+  "max_cluster": 3,
+  "regions": {
+   "0": 11,
+   "1": 25,
+   "2": 2
+  },
+  "filled_area_m2": 19079.27352973936,
+  "through_area_m2": 13396.489502116285,
+  "t_reduce": 0.0019014179999885528,
+  "full": {
+   "nodes": 471,
+   "edges": 2751,
+   "build_s": 0.3347397490000503,
+   "query_s": 1.1513673869999366,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 252,
+   "edges": 432,
+   "build_s": 0.018297122999911153,
+   "query_s": 0.5871265719999883,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.6737458370007516e-05
+  },
+  "hull": {
+   "nodes": 117,
+   "edges": 185,
+   "build_s": 0.002943751999964661,
+   "query_s": 0.31255406000002495,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.6737458370007516e-05,
+   "aug_nodes": 135,
+   "aug_edges": 1428,
+   "aug_s": 0.11825833699992927
+  },
+  "special_queries": 95,
+  "infeasible": 24,
+  "median_L_m": 359.21306577827045
+ }
+]

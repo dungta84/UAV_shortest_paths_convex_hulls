@@ -1,0 +1,7 @@
+square         tested=150 violations=0
+disk           tested=150 violations=0
+ellipse_axis   tested=150 violations=0
+tri_nonsym     tested=150 violations=0
+tilted_seg     tested=150 violations=0
+counterexample: None
+{'scenes': 400, 'skippedA': 20, 'queries': 8000, 'special': 1342, 'multi_gate': 78, 'multi_edge': 78, 'same_edge': 0, 'bad': 0} maxdiff 0.00028931307315005483 time 21

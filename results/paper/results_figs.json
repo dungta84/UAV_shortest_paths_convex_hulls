@@ -1,0 +1,197 @@
+{
+ "R1a": {
+  "path": [
+   [
+    1.2,
+    4.8
+   ],
+   [
+    4.0,
+    1.4
+   ],
+   [
+    9.0,
+    0.8
+   ]
+  ],
+  "length": 9.4404,
+  "regular": {
+   "x1": {
+    "point": [
+     2.46,
+     3.27
+    ],
+    "convex": true
+   },
+   "x2": {
+    "point": [
+     5.997,
+     1.861
+    ],
+    "convex": true
+   },
+   "x3": {
+    "point": [
+     10.0,
+     3.2
+    ],
+    "convex": true
+   },
+   "v": {
+    "point": [
+     4.0,
+     1.4
+    ],
+    "convex": false
+   }
+  }
+ },
+ "R1c": {
+  "kept": [
+   [
+    3.4,
+    2.2
+   ],
+   [
+    5.4,
+    1.3
+   ]
+  ],
+  "discarded": [
+   [
+    3.4,
+    2.2
+   ],
+   [
+    5.6,
+    2.9
+   ]
+  ]
+ },
+ "R5": [
+  {
+   "case": "(a) edge point, one side kept",
+   "angle_of_Ostar_deg": 110,
+   "convex_vertex": true
+  },
+  {
+   "case": "(b) edge point, both sides filled",
+   "angle_of_Ostar_deg": 180,
+   "convex_vertex": false
+  },
+  {
+   "case": "(c) hull vertex",
+   "angle_of_Ostar_deg": 100,
+   "convex_vertex": true
+  }
+ ],
+ "R3": {
+  "excursion_len": 13.332,
+  "replaced_len": 8.153,
+  "vis_area_F": 155.585,
+  "vis_area_in_W": 1.643,
+  "vis_area_Fprime": 153.943,
+  "alley_path": {
+   "path": [
+    [
+     1.1,
+     5.2
+    ],
+    [
+     2.0,
+     6.0
+    ],
+    [
+     3.0,
+     6.0
+    ],
+    [
+     4.2,
+     4.2
+    ],
+    [
+     11.3,
+     1.6
+    ]
+   ],
+   "length": 11.9286,
+   "excursion_end_gates": [
+    [
+     0
+    ],
+    [],
+    [],
+    [
+     1
+    ]
+   ]
+  }
+ },
+ "R4": {
+  "s": [
+   1.1,
+   5.2
+  ],
+  "t": [
+   11.3,
+   1.6
+  ],
+  "len_full": 11.9286,
+  "len_convex": 11.9286,
+  "len_reduced": 11.9286,
+  "len_all_hulls": 12.5495,
+  "graph_convex": [
+   17,
+   36
+  ],
+  "graph_reduced": [
+   13,
+   24
+  ],
+  "pockets": [
+   {
+    "cluster": 0,
+    "ngates": 2,
+    "area": 8.22
+   },
+   {
+    "cluster": 0,
+    "ngates": 1,
+    "area": 0.8
+   },
+   {
+    "cluster": 1,
+    "ngates": 1,
+    "area": 8.0
+   }
+  ]
+ },
+ "R6": {
+  "s": [
+   14.0,
+   4.4
+  ],
+  "t": [
+   1.1,
+   5.2
+  ],
+  "len_truth": 15.5733,
+  "len_algorithm": 15.5733,
+  "N_Q": [
+   [
+    15.0,
+    7.5
+   ],
+   [
+    13.0,
+    7.5
+   ]
+  ],
+  "N_Q_in_Nstar": [
+   false,
+   false
+  ],
+  "n_EQ": 6,
+  "n_Estar": 24
+ }
+}

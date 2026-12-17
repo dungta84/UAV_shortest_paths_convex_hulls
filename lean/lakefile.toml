@@ -1,0 +1,10 @@
+name = "HullReduction"
+defaultTargets = ["HullReduction"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "30995d2de8a8f7fcb6811441242d31b02a5edd3a"
+
+[[lean_lib]]
+name = "HullReduction"

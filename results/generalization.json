@@ -1,0 +1,698 @@
+[
+ {
+  "dataset": "govap",
+  "buildings": 51,
+  "r_m": 2.0,
+  "obstacles": 32,
+  "vertices": 713,
+  "clusters": 25,
+  "max_cluster": 3,
+  "pockets": {
+   "0": 2,
+   "1": 50,
+   "2": 5
+  },
+  "filled_area_m2": 14876.009049899745,
+  "kept_area_m2": 9130.380875473382,
+  "special_queries": 59,
+  "infeasible": 0,
+  "full": {
+   "nodes": 700,
+   "used_nodes": 700,
+   "edges": 5281,
+   "build_s": 1.3265983659999847,
+   "query_ms": 9.710750323333363,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 413,
+   "used_nodes": 413,
+   "edges": 2723,
+   "build_s": 0.4664948010000671,
+   "query_ms": 5.6645181266666595,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.5244286860015563e-05
+  },
+  "tangent": {
+   "nodes": 413,
+   "used_nodes": 412,
+   "edges": 863,
+   "build_s": 0.06565036899996812,
+   "query_ms": 4.863250036666689,
+   "same_feasibility": true,
+   "max_abs_diff_m": 3.7613132519709325e-05
+  },
+  "proposed": {
+   "nodes": 308,
+   "used_nodes": 308,
+   "edges": 601,
+   "build_s": 0.03044466200003626,
+   "query_ms": 3.588700116666814,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.5244286860015563e-05,
+   "pre_s": 0.9890770840000869
+  },
+  "node_red_pct": 25.423728813559322,
+  "edge_red_pct": 30.35921205098494,
+  "query_speedup": 1.355156429505087
+ },
+ {
+  "dataset": "govap",
+  "buildings": 51,
+  "r_m": 3.0,
+  "obstacles": 22,
+  "vertices": 662,
+  "clusters": 17,
+  "max_cluster": 3,
+  "pockets": {
+   "0": 2,
+   "1": 47,
+   "2": 4
+  },
+  "filled_area_m2": 18325.84411895747,
+  "kept_area_m2": 9572.242481621746,
+  "special_queries": 86,
+  "infeasible": 0,
+  "full": {
+   "nodes": 650,
+   "used_nodes": 650,
+   "edges": 4347,
+   "build_s": 1.1364331099999845,
+   "query_ms": 8.169799996666521,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 372,
+   "used_nodes": 372,
+   "edges": 2163,
+   "build_s": 0.3607483640000737,
+   "query_ms": 4.786135973333027,
+   "same_feasibility": true,
+   "max_abs_diff_m": 5.153493589205027e-06
+  },
+  "tangent": {
+   "nodes": 372,
+   "used_nodes": 369,
+   "edges": 721,
+   "build_s": 0.055814462000057574,
+   "query_ms": 4.027124820000078,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.1088609855723917e-05
+  },
+  "proposed": {
+   "nodes": 241,
+   "used_nodes": 241,
+   "edges": 424,
+   "build_s": 0.017021432999968056,
+   "query_ms": 2.4738399666663704,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.1088609855723917e-05,
+   "pre_s": 0.6109313459999157
+  },
+  "node_red_pct": 35.215053763440864,
+  "edge_red_pct": 41.19278779472955,
+  "query_speedup": 1.6278841292336468
+ },
+ {
+  "dataset": "govap",
+  "buildings": 51,
+  "r_m": 5.0,
+  "obstacles": 9,
+  "vertices": 555,
+  "clusters": 6,
+  "max_cluster": 3,
+  "pockets": {
+   "0": 11,
+   "1": 25,
+   "2": 2
+  },
+  "filled_area_m2": 19079.27352973936,
+  "kept_area_m2": 13396.489502116285,
+  "special_queries": 91,
+  "infeasible": 14,
+  "full": {
+   "nodes": 471,
+   "used_nodes": 471,
+   "edges": 2751,
+   "build_s": 0.4266211439999097,
+   "query_ms": 4.3709510733333445,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 252,
+   "used_nodes": 252,
+   "edges": 1258,
+   "build_s": 0.09523468899999443,
+   "query_ms": 2.4634537700001147,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "tangent": {
+   "nodes": 252,
+   "used_nodes": 249,
+   "edges": 432,
+   "build_s": 0.025509214000067004,
+   "query_ms": 2.142838343333248,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.6737458370007516e-05
+  },
+  "proposed": {
+   "nodes": 117,
+   "used_nodes": 117,
+   "edges": 185,
+   "build_s": 0.003915953000046102,
+   "query_ms": 0.9344039433331849,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.6737458370007516e-05,
+   "pre_s": 0.14918299000009938
+  },
+  "node_red_pct": 53.57142857142857,
+  "edge_red_pct": 57.17592592592593,
+  "query_speedup": 2.293267658620278
+ },
+ {
+  "dataset": "q1_benthanh",
+  "buildings": 154,
+  "r_m": 2.0,
+  "obstacles": 34,
+  "vertices": 810,
+  "clusters": 32,
+  "max_cluster": 2,
+  "pockets": {
+   "0": 3,
+   "1": 54,
+   "2": 2
+  },
+  "filled_area_m2": 1372.6160336377825,
+  "kept_area_m2": 534.677071730898,
+  "special_queries": 5,
+  "infeasible": 0,
+  "full": {
+   "nodes": 786,
+   "used_nodes": 786,
+   "edges": 19479,
+   "build_s": 1.5124514259999842,
+   "query_ms": 11.9717514366666,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 549,
+   "used_nodes": 549,
+   "edges": 10749,
+   "build_s": 0.6272959830000104,
+   "query_ms": 7.640053933333206,
+   "same_feasibility": true,
+   "max_abs_diff_m": 8.003138418644085e-07
+  },
+  "tangent": {
+   "nodes": 549,
+   "used_nodes": 541,
+   "edges": 1409,
+   "build_s": 0.08235951799997565,
+   "query_ms": 4.3816088166666605,
+   "same_feasibility": true,
+   "max_abs_diff_m": 8.61245168835012e-05
+  },
+  "proposed": {
+   "nodes": 393,
+   "used_nodes": 392,
+   "edges": 946,
+   "build_s": 0.03931181600000855,
+   "query_ms": 2.6820646266666395,
+   "same_feasibility": true,
+   "max_abs_diff_m": 8.61245168835012e-05,
+   "pre_s": 0.9432851260000348
+  },
+  "node_red_pct": 28.415300546448087,
+  "edge_red_pct": 32.86018452803406,
+  "query_speedup": 1.6336701111159546
+ },
+ {
+  "dataset": "q1_benthanh",
+  "buildings": 154,
+  "r_m": 3.0,
+  "obstacles": 32,
+  "vertices": 718,
+  "clusters": 31,
+  "max_cluster": 2,
+  "pockets": {
+   "0": 4,
+   "1": 56,
+   "2": 1
+  },
+  "filled_area_m2": 1232.8858041880133,
+  "kept_area_m2": 273.18642793495206,
+  "special_queries": 3,
+  "infeasible": 0,
+  "full": {
+   "nodes": 695,
+   "used_nodes": 695,
+   "edges": 16087,
+   "build_s": 1.0523937550000255,
+   "query_ms": 10.305705439999997,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 493,
+   "used_nodes": 493,
+   "edges": 9083,
+   "build_s": 0.520662950999963,
+   "query_ms": 6.666467689999915,
+   "same_feasibility": true,
+   "max_abs_diff_m": 9.328130943231372e-06
+  },
+  "tangent": {
+   "nodes": 493,
+   "used_nodes": 486,
+   "edges": 1268,
+   "build_s": 0.0625695569999607,
+   "query_ms": 3.480643446666818,
+   "same_feasibility": true,
+   "max_abs_diff_m": 4.338944484061358e-05
+  },
+  "proposed": {
+   "nodes": 370,
+   "used_nodes": 370,
+   "edges": 832,
+   "build_s": 0.03023982199999864,
+   "query_ms": 2.2768704800000705,
+   "same_feasibility": true,
+   "max_abs_diff_m": 4.338944484061358e-05,
+   "pre_s": 0.922207286999992
+  },
+  "node_red_pct": 24.949290060851926,
+  "edge_red_pct": 34.384858044164034,
+  "query_speedup": 1.5286962860824258
+ },
+ {
+  "dataset": "q1_benthanh",
+  "buildings": 154,
+  "r_m": 5.0,
+  "obstacles": 27,
+  "vertices": 642,
+  "clusters": 26,
+  "max_cluster": 2,
+  "pockets": {
+   "0": 1,
+   "1": 58,
+   "2": 1
+  },
+  "filled_area_m2": 1848.0176542659847,
+  "kept_area_m2": 934.0387614167965,
+  "special_queries": 5,
+  "infeasible": 0,
+  "full": {
+   "nodes": 636,
+   "used_nodes": 636,
+   "edges": 12155,
+   "build_s": 0.7839319419999811,
+   "query_ms": 9.32654740666654,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 455,
+   "used_nodes": 455,
+   "edges": 7587,
+   "build_s": 0.43747186500002044,
+   "query_ms": 6.002664613333384,
+   "same_feasibility": true,
+   "max_abs_diff_m": 6.46890441657888e-06
+  },
+  "tangent": {
+   "nodes": 455,
+   "used_nodes": 448,
+   "edges": 1078,
+   "build_s": 0.04705478599998969,
+   "query_ms": 3.039579910000043,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.4124405058500997e-05
+  },
+  "proposed": {
+   "nodes": 352,
+   "used_nodes": 352,
+   "edges": 756,
+   "build_s": 0.024130343000024368,
+   "query_ms": 2.4179887400000175,
+   "same_feasibility": true,
+   "max_abs_diff_m": 1.9522447416875366e-05,
+   "pre_s": 0.8383683359999736
+  },
+  "node_red_pct": 22.637362637362635,
+  "edge_red_pct": 29.87012987012987,
+  "query_speedup": 1.2570695056255807
+ },
+ {
+  "dataset": "td_linhtrung",
+  "buildings": 150,
+  "r_m": 2.0,
+  "obstacles": 22,
+  "vertices": 742,
+  "clusters": 9,
+  "max_cluster": 13,
+  "pockets": {
+   "0": 6,
+   "1": 19,
+   "2": 3
+  },
+  "filled_area_m2": 3395.2920750724024,
+  "kept_area_m2": 19362.326882379133,
+  "special_queries": 34,
+  "infeasible": 5,
+  "full": {
+   "nodes": 684,
+   "used_nodes": 684,
+   "edges": 5466,
+   "build_s": 1.2151005759999975,
+   "query_ms": 9.472076656666673,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 443,
+   "used_nodes": 443,
+   "edges": 3165,
+   "build_s": 0.5187047259999531,
+   "query_ms": 6.167421160000117,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "tangent": {
+   "nodes": 443,
+   "used_nodes": 429,
+   "edges": 861,
+   "build_s": 0.06455543399999897,
+   "query_ms": 5.853079786666626,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.2769285465074063e-05
+  },
+  "proposed": {
+   "nodes": 405,
+   "used_nodes": 393,
+   "edges": 789,
+   "build_s": 0.05825997700003427,
+   "query_ms": 4.668931573333452,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.2769285465074063e-05,
+   "pre_s": 0.5184549700000503
+  },
+  "node_red_pct": 8.577878103837467,
+  "edge_red_pct": 8.362369337979093,
+  "query_speedup": 1.2536229530748366
+ },
+ {
+  "dataset": "td_linhtrung",
+  "buildings": 150,
+  "r_m": 3.0,
+  "obstacles": 15,
+  "vertices": 665,
+  "clusters": 7,
+  "max_cluster": 9,
+  "pockets": {
+   "0": 9,
+   "1": 24,
+   "2": 1
+  },
+  "filled_area_m2": 4467.193138783694,
+  "kept_area_m2": 17052.501392292284,
+  "special_queries": 42,
+  "infeasible": 4,
+  "full": {
+   "nodes": 609,
+   "used_nodes": 609,
+   "edges": 4232,
+   "build_s": 0.9623664690000169,
+   "query_ms": 8.374225840000046,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 377,
+   "used_nodes": 377,
+   "edges": 2271,
+   "build_s": 0.44326388799998995,
+   "query_ms": 6.078026649999894,
+   "same_feasibility": true,
+   "max_abs_diff_m": 1.5117095529149083e-05
+  },
+  "tangent": {
+   "nodes": 377,
+   "used_nodes": 370,
+   "edges": 685,
+   "build_s": 0.05224846300001218,
+   "query_ms": 4.947738809999957,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.122145912153428e-05
+  },
+  "proposed": {
+   "nodes": 318,
+   "used_nodes": 311,
+   "edges": 561,
+   "build_s": 0.03313244800000348,
+   "query_ms": 4.065380453333394,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.122145912153428e-05,
+   "pre_s": 0.48255717399996456
+  },
+  "node_red_pct": 15.6498673740053,
+  "edge_red_pct": 18.10218978102189,
+  "query_speedup": 1.2170420128682118
+ },
+ {
+  "dataset": "td_linhtrung",
+  "buildings": 150,
+  "r_m": 5.0,
+  "obstacles": 7,
+  "vertices": 502,
+  "clusters": 5,
+  "max_cluster": 3,
+  "pockets": {
+   "0": 11,
+   "1": 24,
+   "2": 1
+  },
+  "filled_area_m2": 10090.85472822455,
+  "kept_area_m2": 9133.650785252843,
+  "special_queries": 79,
+  "infeasible": 28,
+  "full": {
+   "nodes": 348,
+   "used_nodes": 348,
+   "edges": 2030,
+   "build_s": 0.19638417599998093,
+   "query_ms": 2.6673573299999966,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 225,
+   "used_nodes": 225,
+   "edges": 1180,
+   "build_s": 0.06619357900001432,
+   "query_ms": 1.6215956466667574,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "tangent": {
+   "nodes": 225,
+   "used_nodes": 218,
+   "edges": 366,
+   "build_s": 0.015603757000008045,
+   "query_ms": 1.738543449999952,
+   "same_feasibility": true,
+   "max_abs_diff_m": 1.0914409131146385e-05
+  },
+  "proposed": {
+   "nodes": 133,
+   "used_nodes": 130,
+   "edges": 213,
+   "build_s": 0.004732906999947772,
+   "query_ms": 0.9649989366666508,
+   "same_feasibility": true,
+   "max_abs_diff_m": 1.567417899650536e-05,
+   "pre_s": 0.13964548799992826
+  },
+  "node_red_pct": 40.888888888888886,
+  "edge_red_pct": 41.80327868852459,
+  "query_speedup": 1.8016014152360815
+ },
+ {
+  "dataset": "td_thaodien",
+  "buildings": 385,
+  "r_m": 2.0,
+  "obstacles": 126,
+  "vertices": 2868,
+  "clusters": 100,
+  "max_cluster": 5,
+  "pockets": {
+   "0": 9,
+   "1": 231,
+   "2": 20
+  },
+  "filled_area_m2": 12046.467058364891,
+  "kept_area_m2": 12656.600384272668,
+  "special_queries": 40,
+  "infeasible": 0,
+  "full": {
+   "nodes": 2808,
+   "used_nodes": 2808,
+   "edges": 36558,
+   "build_s": 56.031557185,
+   "query_ms": 104.56715762333317,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 1908,
+   "used_nodes": 1908,
+   "edges": 23353,
+   "build_s": 26.955218918000014,
+   "query_ms": 69.33169209000008,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "tangent": {
+   "nodes": 1908,
+   "used_nodes": 1865,
+   "edges": 5396,
+   "build_s": 2.384485653000013,
+   "query_ms": 55.59769515666668,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.0923916054016445e-05
+  },
+  "proposed": {
+   "nodes": 1379,
+   "used_nodes": 1364,
+   "edges": 3489,
+   "build_s": 0.8479958610000153,
+   "query_ms": 29.807638793333425,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.0923916054016445e-05,
+   "pre_s": 29.361859581000033
+  },
+  "node_red_pct": 27.725366876310275,
+  "edge_red_pct": 35.3409933283914,
+  "query_speedup": 1.865216347465311
+ },
+ {
+  "dataset": "td_thaodien",
+  "buildings": 385,
+  "r_m": 3.0,
+  "obstacles": 82,
+  "vertices": 2496,
+  "clusters": 62,
+  "max_cluster": 4,
+  "pockets": {
+   "0": 20,
+   "1": 191,
+   "2": 13
+  },
+  "filled_area_m2": 17163.261026954784,
+  "kept_area_m2": 17858.575406549346,
+  "special_queries": 68,
+  "infeasible": 2,
+  "full": {
+   "nodes": 2361,
+   "used_nodes": 2361,
+   "edges": 26801,
+   "build_s": 34.66770151100002,
+   "query_ms": 71.55525253999978,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 1535,
+   "used_nodes": 1535,
+   "edges": 15945,
+   "build_s": 14.973944504999963,
+   "query_ms": 47.54087407333335,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "tangent": {
+   "nodes": 1535,
+   "used_nodes": 1491,
+   "edges": 3872,
+   "build_s": 1.5341616540000587,
+   "query_ms": 39.2158668733335,
+   "same_feasibility": true,
+   "max_abs_diff_m": 1.202603687033843e-05
+  },
+  "proposed": {
+   "nodes": 1008,
+   "used_nodes": 994,
+   "edges": 2175,
+   "build_s": 0.42041715999994267,
+   "query_ms": 17.392126313333165,
+   "same_feasibility": true,
+   "max_abs_diff_m": 1.202603687033843e-05,
+   "pre_s": 14.544821147999983
+  },
+  "node_red_pct": 34.33224755700326,
+  "edge_red_pct": 43.82747933884298,
+  "query_speedup": 2.254805776293713
+ },
+ {
+  "dataset": "td_thaodien",
+  "buildings": 385,
+  "r_m": 5.0,
+  "obstacles": 36,
+  "vertices": 1962,
+  "clusters": 10,
+  "max_cluster": 17,
+  "pockets": {
+   "0": 15,
+   "1": 43,
+   "2": 4
+  },
+  "filled_area_m2": 6019.036366674096,
+  "kept_area_m2": 72890.14588438401,
+  "special_queries": 17,
+  "infeasible": 2,
+  "full": {
+   "nodes": 1871,
+   "used_nodes": 1871,
+   "edges": 16240,
+   "build_s": 18.683251853,
+   "query_ms": 48.640459459999946,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 1191,
+   "used_nodes": 1191,
+   "edges": 9537,
+   "build_s": 7.638927650000028,
+   "query_ms": 28.353172149999942,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "tangent": {
+   "nodes": 1191,
+   "used_nodes": 1140,
+   "edges": 2330,
+   "build_s": 0.7758960119999756,
+   "query_ms": 23.740649743333506,
+   "same_feasibility": true,
+   "max_abs_diff_m": 8.52475557167054e-06
+  },
+  "proposed": {
+   "nodes": 1071,
+   "used_nodes": 1027,
+   "edges": 2056,
+   "build_s": 0.5649075000000039,
+   "query_ms": 21.709202219999877,
+   "same_feasibility": true,
+   "max_abs_diff_m": 8.52475557167054e-06,
+   "pre_s": 4.646264624999958
+  },
+  "node_red_pct": 10.075566750629728,
+  "edge_red_pct": 11.759656652360517,
+  "query_speedup": 1.0935754111434888
+ }
+]

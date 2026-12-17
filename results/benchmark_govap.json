@@ -1,0 +1,320 @@
+[
+ {
+  "dataset": "govap",
+  "r_m": 2.0,
+  "seed": 1,
+  "npairs": 300,
+  "n_obstacles": 32,
+  "n_vertices": 713,
+  "n_clusters": 25,
+  "special_queries": 59,
+  "infeasible": 0,
+  "median_L_m": 369.8822649721726,
+  "full": {
+   "nodes": 700,
+   "used_nodes": 700,
+   "edges": 5281,
+   "build_s": 1.307144621999953,
+   "query_ms": 9.705411503333417,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 413,
+   "used_nodes": 413,
+   "edges": 2723,
+   "build_s": 0.410874084999989,
+   "query_ms": 5.5834616299999125,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.5244286860015563e-05
+  },
+  "tangent": {
+   "nodes": 413,
+   "used_nodes": 412,
+   "edges": 863,
+   "build_s": 0.07330551699999432,
+   "query_ms": 5.0604399433334875,
+   "same_feasibility": true,
+   "max_abs_diff_m": 3.7613132519709325e-05
+  },
+  "proposed": {
+   "nodes": 308,
+   "used_nodes": 308,
+   "edges": 601,
+   "build_s": 0.027840066999999635,
+   "query_ms": 3.217515463333219,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.5244286860015563e-05,
+   "reduce_s": 0.009317192999958479,
+   "aug_s": 0.857527905999973,
+   "aug_nodes": 105,
+   "aug_edges": 2461,
+   "pre_s": 0.8934696399999211
+  }
+ },
+ {
+  "dataset": "govap",
+  "r_m": 2.0,
+  "seed": 2,
+  "npairs": 300,
+  "n_obstacles": 32,
+  "n_vertices": 713,
+  "n_clusters": 25,
+  "special_queries": 64,
+  "infeasible": 0,
+  "median_L_m": 351.6584565790416,
+  "full": {
+   "nodes": 700,
+   "used_nodes": 700,
+   "edges": 5281,
+   "build_s": 1.3542874930000153,
+   "query_ms": 9.685876629999939,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 413,
+   "used_nodes": 413,
+   "edges": 2723,
+   "build_s": 0.4621789639999747,
+   "query_ms": 5.951587833333368,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "tangent": {
+   "nodes": 413,
+   "used_nodes": 412,
+   "edges": 863,
+   "build_s": 0.0635363569999754,
+   "query_ms": 4.938845350000065,
+   "same_feasibility": true,
+   "max_abs_diff_m": 4.196912016141141e-05
+  },
+  "proposed": {
+   "nodes": 308,
+   "used_nodes": 308,
+   "edges": 601,
+   "build_s": 0.02652704199999789,
+   "query_ms": 3.3801790366665805,
+   "same_feasibility": true,
+   "max_abs_diff_m": 4.196912016141141e-05,
+   "reduce_s": 0.009005073000025732,
+   "aug_s": 0.7953480160000481,
+   "aug_nodes": 105,
+   "aug_edges": 2461,
+   "pre_s": 0.8306232990000808
+  }
+ },
+ {
+  "dataset": "govap",
+  "r_m": 3.0,
+  "seed": 1,
+  "npairs": 300,
+  "n_obstacles": 22,
+  "n_vertices": 662,
+  "n_clusters": 17,
+  "special_queries": 86,
+  "infeasible": 0,
+  "median_L_m": 371.7732032483856,
+  "full": {
+   "nodes": 650,
+   "used_nodes": 650,
+   "edges": 4347,
+   "build_s": 1.1483858230000124,
+   "query_ms": 8.060345073333414,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 372,
+   "used_nodes": 372,
+   "edges": 2163,
+   "build_s": 0.368774540000004,
+   "query_ms": 4.828257346666571,
+   "same_feasibility": true,
+   "max_abs_diff_m": 5.153493589205027e-06
+  },
+  "tangent": {
+   "nodes": 372,
+   "used_nodes": 369,
+   "edges": 721,
+   "build_s": 0.05419168000003083,
+   "query_ms": 4.059802849999983,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.1088609855723917e-05
+  },
+  "proposed": {
+   "nodes": 241,
+   "used_nodes": 241,
+   "edges": 424,
+   "build_s": 0.016560516000026837,
+   "query_ms": 2.516742896666718,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.1088609855723917e-05,
+   "reduce_s": 0.006596396999952958,
+   "aug_s": 0.5612077719999888,
+   "aug_nodes": 132,
+   "aug_edges": 2309,
+   "pre_s": 0.5867423739999822
+  }
+ },
+ {
+  "dataset": "govap",
+  "r_m": 3.0,
+  "seed": 2,
+  "npairs": 300,
+  "n_obstacles": 22,
+  "n_vertices": 662,
+  "n_clusters": 17,
+  "special_queries": 90,
+  "infeasible": 0,
+  "median_L_m": 401.80780484280206,
+  "full": {
+   "nodes": 650,
+   "used_nodes": 650,
+   "edges": 4347,
+   "build_s": 1.1050534490000246,
+   "query_ms": 8.061756790000155,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 372,
+   "used_nodes": 372,
+   "edges": 2163,
+   "build_s": 0.38416683899998816,
+   "query_ms": 4.740998383333401,
+   "same_feasibility": true,
+   "max_abs_diff_m": 1.423096625785547e-05
+  },
+  "tangent": {
+   "nodes": 372,
+   "used_nodes": 369,
+   "edges": 721,
+   "build_s": 0.0541497339999637,
+   "query_ms": 4.401977093333282,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.1088609855723917e-05
+  },
+  "proposed": {
+   "nodes": 241,
+   "used_nodes": 241,
+   "edges": 424,
+   "build_s": 0.016203679000000193,
+   "query_ms": 2.4795366366665426,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.1088609855723917e-05,
+   "reduce_s": 0.006385265000005802,
+   "aug_s": 0.5689175159999991,
+   "aug_nodes": 132,
+   "aug_edges": 2309,
+   "pre_s": 0.5912199599999894
+  }
+ },
+ {
+  "dataset": "govap",
+  "r_m": 5.0,
+  "seed": 1,
+  "npairs": 300,
+  "n_obstacles": 9,
+  "n_vertices": 555,
+  "n_clusters": 6,
+  "special_queries": 91,
+  "infeasible": 14,
+  "median_L_m": 362.1349822963757,
+  "full": {
+   "nodes": 471,
+   "used_nodes": 471,
+   "edges": 2751,
+   "build_s": 0.43100819300002513,
+   "query_ms": 4.345126313333291,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 252,
+   "used_nodes": 252,
+   "edges": 1258,
+   "build_s": 0.12317291899995553,
+   "query_ms": 2.475537806666542,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "tangent": {
+   "nodes": 252,
+   "used_nodes": 249,
+   "edges": 432,
+   "build_s": 0.01894855099999404,
+   "query_ms": 2.010503536666685,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.6737458370007516e-05
+  },
+  "proposed": {
+   "nodes": 117,
+   "used_nodes": 117,
+   "edges": 185,
+   "build_s": 0.003140198999972199,
+   "query_ms": 1.160079449999974,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.6737458370007516e-05,
+   "reduce_s": 0.0024676099999965118,
+   "aug_s": 0.13817479900001217,
+   "aug_nodes": 135,
+   "aug_edges": 1428,
+   "pre_s": 0.14342737700002317
+  }
+ },
+ {
+  "dataset": "govap",
+  "r_m": 5.0,
+  "seed": 2,
+  "npairs": 300,
+  "n_obstacles": 9,
+  "n_vertices": 555,
+  "n_clusters": 6,
+  "special_queries": 95,
+  "infeasible": 24,
+  "median_L_m": 359.21306577827045,
+  "full": {
+   "nodes": 471,
+   "used_nodes": 471,
+   "edges": 2751,
+   "build_s": 0.4157087459999502,
+   "query_ms": 4.229996783333452,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "convex": {
+   "nodes": 252,
+   "used_nodes": 252,
+   "edges": 1258,
+   "build_s": 0.12083442200002992,
+   "query_ms": 2.297604276666713,
+   "same_feasibility": true,
+   "max_abs_diff_m": 0.0
+  },
+  "tangent": {
+   "nodes": 252,
+   "used_nodes": 249,
+   "edges": 432,
+   "build_s": 0.01921016400001463,
+   "query_ms": 2.134215293333265,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.6737458370007516e-05
+  },
+  "proposed": {
+   "nodes": 117,
+   "used_nodes": 117,
+   "edges": 185,
+   "build_s": 0.0031215529999713,
+   "query_ms": 1.1616445533333792,
+   "same_feasibility": true,
+   "max_abs_diff_m": 2.6737458370007516e-05,
+   "reduce_s": 0.002322718000016266,
+   "aug_s": 0.16392173500003082,
+   "aug_nodes": 135,
+   "aug_edges": 1428,
+   "pre_s": 0.16910951500000238
+  }
+ }
+]
