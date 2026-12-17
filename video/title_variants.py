@@ -9,7 +9,7 @@ W, Hh, FPS = 1280, 720, 30
 TXT, GREY = '#202124', '#5f6368'
 CG1 = 'Convex hulls and exact visibility-graph reduction'
 CG2 = 'for Euclidean shortest paths among polygonal obstacles,'
-CG3 = 'with an application to UAV flight among buildings'
+CG3 = 'with an application to UAV flight in urban areas'
 SCENE = 'Example on a real urban scene: 51 building outlines, inflated by a safety radius r = 3 m'
 AUTH = 'Trần Anh Dũng'
 AFF = 'IMACS, Ho Chi Minh City University of Technology (HCMUT), VNU-HCM; Industrial University of Ho Chi Minh City (IUH)'
